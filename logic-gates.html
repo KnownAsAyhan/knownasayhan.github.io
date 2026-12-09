@@ -3,11 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital Logic: From Theory to Reality — an interactive logic gate laboratory by Ayhan Niyazli and Team 43.">
   <title>Digital Logic: From Theory to Reality | Ayhan Niyazli</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/projects.css">
+  <link rel="stylesheet" href="css/logic-gates.css">
 </head>
-<body class="projects-page">
+<body class="projects-page logic-page">
   <header class="site-header" id="top">
     <nav class="nav-container" aria-label="Primary navigation">
       <a class="personal-logo" href="index.html" aria-label="Ayhan Niyazli home">AYHAN<span>.</span></a>
@@ -20,15 +22,180 @@
       </div>
     </nav>
   </header>
-  <main class="mission-control">
-    <div class="mission-heading">
-      <p class="mission-kicker"><span></span> Mission 01</p>
-      <h1>Digital Logic<span>.</span></h1>
-      <p class="mission-summary">From Theory to Reality — detailed mission page coming soon.</p>
-      <a class="explore-mission" href="projects.html" style="max-width:180px;margin-top:24px"><span>Mission Archive</span><b>←</b></a>
-    </div>
+
+  <main class="logic-main">
+    <section class="logic-hero" aria-labelledby="project-title">
+      <div class="logic-hero-copy">
+        <p class="logic-kicker"><span></span> Mission 01 / Logic Gates</p>
+        <h1 id="project-title">Digital Logic:<br><strong>From Theory to Reality</strong></h1>
+        <p class="logic-lead">A physical digital logic project completed by Team 43, translating Boolean principles into working circuit behavior.</p>
+        <a class="back-link" href="projects.html"><span aria-hidden="true">←</span> Back to Mission Control</a>
+      </div>
+
+      <aside class="project-overview" aria-label="Project overview">
+        <div><span>Team</span><strong>43</strong></div>
+        <div><span>Role</span><strong>XOR</strong></div>
+        <div><span>Contribution</span><strong>25%</strong></div>
+      </aside>
+    </section>
+
+    <section class="laboratory-section" aria-labelledby="lab-title">
+      <div class="section-heading">
+        <p>Interactive module 01</p>
+        <h2 id="lab-title">Logic Gate Laboratory</h2>
+      </div>
+
+      <div class="laboratory-shell">
+        <div class="gate-selector" role="radiogroup" aria-label="Select a logic gate">
+          <button class="gate-option active" type="button" role="radio" aria-checked="true" data-gate="NOT">NOT</button>
+          <button class="gate-option" type="button" role="radio" aria-checked="false" data-gate="AND">AND</button>
+          <button class="gate-option" type="button" role="radio" aria-checked="false" data-gate="OR">OR</button>
+          <button class="gate-option" type="button" role="radio" aria-checked="false" data-gate="XOR">XOR</button>
+        </div>
+
+        <div class="lab-grid">
+          <div class="lab-controls">
+            <p class="lab-label">Input controls</p>
+            <div class="switch-row">
+              <span>Input A</span>
+              <button class="binary-switch" id="input-a" type="button" role="switch" aria-checked="false" aria-label="Input A, currently 0"><b>0</b></button>
+            </div>
+            <div class="switch-row" id="input-b-row">
+              <span>Input B</span>
+              <button class="binary-switch" id="input-b" type="button" role="switch" aria-checked="false" aria-label="Input B, currently 0"><b>0</b></button>
+            </div>
+            <button class="reset-button" id="reset-lab" type="button">Reset inputs</button>
+          </div>
+
+          <div class="gate-circuit" aria-label="Interactive logic gate circuit">
+            <svg id="logic-gate-svg" viewBox="0 0 540 300" role="img" aria-labelledby="gate-svg-title">
+              <title id="gate-svg-title">NOT logic gate circuit</title>
+              <g class="circuit-grid" aria-hidden="true"></g>
+
+              <g class="input-a-circuit" id="input-a-circuit">
+                <path class="signal inactive" id="path-a-input" d="M45 92H168"/>
+                <circle class="signal-node" id="input-a-node" cx="45" cy="92" r="8"/>
+                <text class="binary-label" id="label-a" x="18" y="98">0</text>
+              </g>
+
+              <g class="input-b-circuit" id="input-b-circuit">
+                <path class="signal inactive" id="path-b-input" d="M45 208H168"/>
+                <circle class="signal-node" id="input-b-node" cx="45" cy="208" r="8"/>
+                <text class="binary-label" id="label-b" x="18" y="214">0</text>
+              </g>
+
+              <g id="gate-symbol" class="gate-symbol" aria-hidden="true"></g>
+
+              <g class="output-circuit">
+                <circle class="led-halo" id="led-halo" cx="445" cy="150" r="34"/>
+                <circle class="led" id="output-led" cx="445" cy="150" r="18"/>
+                <text class="output-label" x="424" y="210">OUTPUT</text>
+                <text class="output-value" id="output-value" x="439" y="238">0</text>
+              </g>
+            </svg>
+            <div class="signal-legend" aria-label="Signal state legend">
+              <span><i class="legend-one"></i> Binary 1 / active</span>
+              <span><i class="legend-zero"></i> Binary 0 / inactive</span>
+            </div>
+          </div>
+
+          <div class="gate-readout">
+            <p class="lab-label">Gate analysis</p>
+            <h3 id="gate-name">NOT Gate</h3>
+            <div class="expression" id="boolean-expression">¬A</div>
+            <p class="gate-explanation" id="gate-explanation">The NOT output is the inverse of input A: 0 becomes 1 and 1 becomes 0.</p>
+          </div>
+        </div>
+
+        <div class="truth-table-panel">
+          <div class="truth-heading">
+            <p class="lab-label">Live truth table</p>
+            <span id="selected-gate-label">NOT</span>
+          </div>
+          <div class="truth-table-wrap">
+            <table class="truth-table">
+              <thead><tr id="truth-head"><th>A</th><th>B</th><th>Output</th></tr></thead>
+              <tbody id="truth-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="challenge-section" aria-labelledby="challenge-title">
+      <div class="section-heading">
+        <p>Interactive module 02</p>
+        <h2 id="challenge-title">Logic Gate Challenge</h2>
+      </div>
+
+      <div class="challenge-shell">
+        <div class="challenge-status">
+          <div><span>Question</span><strong id="question-number">1 / 5</strong></div>
+          <div><span>Score</span><strong id="challenge-score">0</strong></div>
+        </div>
+
+        <div class="challenge-question" id="challenge-question">
+          <p class="challenge-gate" id="challenge-gate">XOR</p>
+          <h3 id="challenge-prompt">What is the output?</h3>
+          <div class="challenge-inputs" id="challenge-inputs"><span>A = 0</span><span>B = 1</span></div>
+          <div class="answer-buttons">
+            <button type="button" data-answer="0">Output 0</button>
+            <button type="button" data-answer="1">Output 1</button>
+          </div>
+          <p class="challenge-feedback" id="challenge-feedback" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="challenge-result" id="challenge-result" hidden>
+          <p class="result-kicker">Challenge complete</p>
+          <h3 id="result-title">Result</h3>
+          <p id="result-message"></p>
+          <div class="master-achievement" id="master-achievement" hidden><span>◆</span><div><small>Achievement unlocked</small><strong>Digital Logic Master</strong></div></div>
+          <button class="replay-button" id="replay-challenge" type="button">Replay challenge</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contribution-section" aria-labelledby="contribution-title">
+      <div class="section-heading"><p>Personal contribution</p><h2 id="contribution-title">My Role in the Circuit</h2></div>
+      <div class="contribution-grid">
+        <article class="contribution-main">
+          <p class="card-index">Ayhan Niyazli / XOR</p>
+          <h3>Designing and implementing the XOR gate</h3>
+          <p>I designed and implemented the physical XOR gate in collaboration with Team 7. XOR was the gate assigned to my individual responsibility within the team project.</p>
+          <p>XOR produces an active output when its two inputs differ: 0 and 1 produce 1, while 0 and 0 or 1 and 1 produce 0.</p>
+          <blockquote>Applying Boolean theory to physical circuit construction made it possible to test input combinations, observe the resulting output and troubleshoot the system step by step.</blockquote>
+        </article>
+        <aside class="contribution-metric"><span>Individual contribution</span><strong>25%</strong><p>Team 43 / Mission 01</p></aside>
+      </div>
+    </section>
+
+    <section class="team-section" aria-labelledby="team-title">
+      <div class="section-heading"><p>Team 43</p><h2 id="team-title">Project Contributors</h2></div>
+      <div class="team-grid">
+        <article class="team-card"><p class="card-index">01 / Leadership</p><h3>Aian Ajili</h3><p>Team leader, coordination and NOT gate implementation.</p><strong>25%</strong></article>
+        <article class="team-card own-card"><p class="card-index">02 / My contribution</p><h3>Ayhan Niyazli</h3><p>XOR gate design and implementation in collaboration with Team 7.</p><strong>25%</strong></article>
+        <article class="team-card"><p class="card-index">03 / OR gate</p><h3>Duyghu Mammadzada</h3><p>OR gate implementation and video editing.</p><strong>25%</strong></article>
+        <article class="team-card"><p class="card-index">04 / AND gate</p><h3>Leyla Mammadli</h3><p>AND gate implementation and video recording.</p><strong>25%</strong></article>
+      </div>
+    </section>
+
+    <section class="video-section" aria-labelledby="video-title">
+      <div class="section-heading"><p>Original record</p><h2 id="video-title">Project Video</h2></div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube-nocookie.com/embed/B1xX3IzyamY" title="Digital Logic: From Theory to Reality - original project video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+      <a class="video-fallback" href="https://www.youtube.com/watch?v=B1xX3IzyamY" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+    </section>
+
+    <section class="photo-section" id="project-photos" aria-labelledby="photos-title" hidden>
+      <div class="section-heading"><p>Project archive</p><h2 id="photos-title">Project Photographs</h2></div>
+      <div class="photo-gallery"></div>
+    </section>
   </main>
+
   <footer class="site-footer" id="footer"><div class="footer-inner"><a class="footer-logo" href="#top">AYHAN<span>.</span></a><p>&copy; <span id="current-year"></span> Ayhan Niyazli</p><p class="footer-location">ADA University <span></span> Baku, Azerbaijan</p></div></footer>
+
   <script src="js/main.js"></script>
+  <script src="js/logic-gates.js"></script>
 </body>
 </html>
