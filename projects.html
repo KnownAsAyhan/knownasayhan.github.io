@@ -3,10 +3,182 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ayhan Niyazli's project mission archive.">
   <title>Projects | Ayhan Niyazli</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/projects.css">
 </head>
-<body>
+<body class="projects-page">
+  <canvas id="mission-particles" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a class="personal-logo" href="index.html" aria-label="Ayhan Niyazli home">AYHAN<span>.</span></a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link active" href="projects.html" aria-current="page">Projects</a>
+        <a class="github-link" href="https://github.com/KnownAsAyhan/knownasayhan.github.io" target="_blank" rel="noopener noreferrer" aria-label="View this portfolio repository on GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="mission-control">
+    <div class="mission-heading">
+      <p class="mission-kicker"><span></span> Project Archive / 2026</p>
+      <h1>Mission Control<span>.</span></h1>
+      <p class="mission-summary">Three engineering missions. One continuous journey.</p>
+    </div>
+
+    <section class="mission-grid" aria-label="Project missions">
+      <article class="mission-card mission-cyan" tabindex="0">
+        <div class="card-grid" aria-hidden="true"></div>
+        <div class="mission-card-top">
+          <span class="mission-number">Mission 01</span>
+          <span class="mission-status"><i></i> Completed</span>
+        </div>
+
+        <div class="mission-visual logic-visual" aria-label="Animated XOR logic gate illustration">
+          <svg viewBox="0 0 300 190" role="img" aria-labelledby="logic-title">
+            <title id="logic-title">XOR logic gate with glowing inputs and output</title>
+            <g class="signal-lines">
+              <path d="M18 55H88"/><path d="M18 135H88"/><path d="M210 95H282"/>
+            </g>
+            <circle class="input-node input-a" cx="18" cy="55" r="7"/>
+            <circle class="input-node input-b" cx="18" cy="135" r="7"/>
+            <g class="gate-body">
+              <path d="M82 38C112 42 128 60 134 95C128 130 112 148 82 152C104 129 108 61 82 38Z"/>
+              <path d="M98 38C128 42 148 60 154 95C148 130 128 148 98 152C122 129 126 61 98 38Z"/>
+              <path d="M154 95H210"/>
+            </g>
+            <circle class="led-ring" cx="282" cy="95" r="14"/>
+            <circle class="led-core" cx="282" cy="95" r="7"/>
+            <text x="126" y="101">XOR</text>
+          </svg>
+        </div>
+
+        <div class="mission-copy">
+          <p class="mission-category">Logic Gates</p>
+          <h2>Digital Logic: From Theory to Reality</h2>
+          <p class="mission-description">Our team designed and built physical AND, OR, NOT and XOR logic gates. My responsibility was designing and implementing the XOR gate in collaboration with Team 7.</p>
+
+          <dl class="mission-meta">
+            <div><dt>My role</dt><dd>XOR Gate Design and Implementation</dd></div>
+            <div><dt>Contribution</dt><dd>25%</dd></div>
+            <div><dt>Team</dt><dd>43</dd></div>
+          </dl>
+
+          <div class="mission-actions">
+            <a class="explore-mission" href="logic-gates.html"><span>Explore Mission</span><b aria-hidden="true">→</b></a>
+            <a class="video-link" href="https://www.youtube.com/watch?v=B1xX3IzyamY" target="_blank" rel="noopener noreferrer">Original video ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mission-card mission-purple" tabindex="0">
+        <div class="card-grid" aria-hidden="true"></div>
+        <div class="mission-card-top">
+          <span class="mission-number">Mission 02</span>
+          <span class="mission-status"><i></i> Completed</span>
+        </div>
+
+        <div class="mission-visual ai-visual" aria-label="Animated artificial intelligence and creativity illustration">
+          <svg viewBox="0 0 300 190" role="img" aria-labelledby="ai-title">
+            <title id="ai-title">Artificial intelligence generating creative educational ideas</title>
+            <g class="ai-orbits">
+              <ellipse cx="150" cy="95" rx="82" ry="38"/>
+              <ellipse cx="150" cy="95" rx="82" ry="38"/>
+              <ellipse cx="150" cy="95" rx="82" ry="38"/>
+            </g>
+            <circle class="ai-core" cx="150" cy="95" r="38"/>
+            <path class="ai-brain" d="M134 82c-10 2-12 20 0 20M166 82c10 2 12 20 0 20M134 82c4-13 17-14 16-2M166 82c-4-13-17-14-16-2M134 102c4 13 17 14 16 2M166 102c-4 13-17 14-16 2M150 80v30"/>
+            <circle class="orbit-dot dot-one" cx="232" cy="95" r="5"/>
+            <circle class="orbit-dot dot-two" cx="109" cy="35" r="5"/>
+            <circle class="orbit-dot dot-three" cx="109" cy="155" r="5"/>
+            <path class="idea-spark" d="M150 57v-18M150 133v18M112 95H94M188 95h18"/>
+          </svg>
+        </div>
+
+        <div class="mission-copy">
+          <p class="mission-category">Hour of Code</p>
+          <h2>Teaching AI Through Creativity</h2>
+          <p class="mission-description">Our team organized an educational workshop for 16 participants at the Tut Əlimdən children's rehabilitation center in Buzovna on November 13, 2026. My responsibility was helping participants apply prompt-writing skills to imagine and generate images of future schools.</p>
+
+          <dl class="mission-meta">
+            <div><dt>My role</dt><dd>AI Prompt-Writing Activities</dd></div>
+            <div><dt>Contribution</dt><dd>25%</dd></div>
+            <div><dt>Team</dt><dd>43</dd></div>
+          </dl>
+
+          <div class="mission-actions">
+            <a class="explore-mission" href="hour-of-code.html"><span>Explore Mission</span><b aria-hidden="true">→</b></a>
+            <a class="video-link" href="https://www.youtube.com/watch?v=XfaqX0aITNU" target="_blank" rel="noopener noreferrer">Original video ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mission-card mission-green" tabindex="0">
+        <div class="card-grid" aria-hidden="true"></div>
+        <div class="mission-card-top">
+          <span class="mission-number">Mission 03</span>
+          <span class="mission-status"><i></i> Completed</span>
+        </div>
+
+        <div class="mission-visual robot-visual" aria-label="Animated EV3-style line-following robot illustration">
+          <svg viewBox="0 0 300 190" role="img" aria-labelledby="robot-title">
+            <title id="robot-title">EV3-style robot following a curved black line</title>
+            <path class="track-line" d="M-10 155C52 155 50 105 112 105C176 105 170 56 310 56"/>
+            <path class="track-glow" d="M-10 155C52 155 50 105 112 105C176 105 170 56 310 56"/>
+            <g class="robot-body">
+              <rect x="112" y="48" width="88" height="58" rx="8"/>
+              <rect class="ev3-screen" x="126" y="59" width="60" height="30" rx="3"/>
+              <circle class="screen-dot" cx="156" cy="74" r="4"/>
+              <circle class="robot-wheel" cx="126" cy="112" r="13"/>
+              <circle class="robot-wheel" cx="186" cy="112" r="13"/>
+              <path class="sensor-arm" d="M108 111H92"/>
+              <rect class="color-sensor" x="82" y="103" width="18" height="16" rx="3"/>
+              <circle class="sensor-light" cx="91" cy="111" r="3"/>
+            </g>
+            <circle class="target-dot" cx="292" cy="56" r="6"/>
+          </svg>
+        </div>
+
+        <div class="mission-copy">
+          <p class="mission-category">Robotics</p>
+          <h2>Autonomous Line-Following Robot</h2>
+          <p class="mission-description">Our team developed a LEGO Mindstorms EV3 robot that follows a black line using a color sensor and adjusts its direction through differential motor speeds. My responsibility was writing the robot's program.</p>
+
+          <dl class="mission-meta">
+            <div><dt>My role</dt><dd>Programming and Algorithm Development</dd></div>
+            <div><dt>Contribution</dt><dd>25%</dd></div>
+            <div><dt>Team</dt><dd>43</dd></div>
+          </dl>
+
+          <div class="mission-actions">
+            <a class="explore-mission" href="robotics.html"><span>Explore Mission</span><b aria-hidden="true">→</b></a>
+            <a class="video-link" href="https://www.youtube.com/watch?v=EpHvBqqY4OQ" target="_blank" rel="noopener noreferrer">Original video ↗</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="footer-inner">
+      <a class="footer-logo" href="#top">AYHAN<span>.</span></a>
+      <p>&copy; <span id="current-year"></span> Ayhan Niyazli</p>
+      <p class="footer-location">ADA University <span></span> Baku, Azerbaijan</p>
+    </div>
+  </footer>
+
   <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
 </body>
 </html>
