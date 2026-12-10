@@ -3,41 +3,150 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Autonomous line-following robot project by Ayhan Niyazli and Team 43.">
   <title>Autonomous Line-Following Robot | Ayhan Niyazli</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/projects.css">
+  <link rel="stylesheet" href="css/robotics.css">
 </head>
-<body class="projects-page">
+<body class="projects-page robotics-page">
   <header class="site-header" id="top">
     <nav class="nav-container" aria-label="Primary navigation">
       <a class="personal-logo" href="index.html" aria-label="Ayhan Niyazli home">AYHAN<span>.</span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
       <div class="nav-links" id="nav-links">
         <a class="nav-link" href="index.html">Home</a>
         <a class="nav-link" href="about.html">About</a>
         <a class="nav-link active" href="projects.html">Projects</a>
-        <a class="github-link" href="https://github.com/KnownAsAyhan/knownasayhan.github.io" target="_blank" rel="noopener noreferrer" aria-label="View this portfolio repository on GitHub">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
-          </svg>
-        </a>
+        <a class="github-link" href="https://github.com/KnownAsAyhan/knownasayhan.github.io" target="_blank" rel="noopener noreferrer" aria-label="View this portfolio repository on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg></a>
       </div>
     </nav>
   </header>
-  <main class="mission-control">
-    <div class="mission-heading">
-      <p class="mission-kicker"><span></span> Mission 03</p>
-      <h1>Autonomous Robot<span>.</span></h1>
-      <p class="mission-summary">Line-Following System — detailed mission page coming soon.</p>
-      <a class="explore-mission" href="projects.html" style="max-width:180px;margin-top:24px">
-        <span>Mission Archive</span><b>←</b>
+
+  <main class="robotics-main">
+    <section class="robotics-hero" aria-labelledby="project-title">
+      <div>
+        <p class="robotics-kicker"><span></span> Mission 03 / Robotics</p>
+        <h1 id="project-title">Autonomous<br><strong>Line-Following Robot</strong></h1>
+        <p class="robotics-lead">Team 43 developed a LEGO Mindstorms EV3 robot that follows a black line using a color sensor and adjusts its movement through differential motor speeds.</p>
+        <p class="robotics-subtitle">Bringing algorithms to life through autonomous navigation.</p>
+        <a class="back-link" href="projects.html"><span aria-hidden="true">←</span> Back to Mission Control</a>
+      </div>
+      <aside class="mission-overview" aria-label="Project overview">
+        <div><span>Team</span><strong>43</strong></div>
+        <div><span>My role</span><strong>Programming and Algorithm Development</strong></div>
+        <div><span>Contribution</span><strong>25%</strong></div>
+        <div><span>Status</span><strong class="completed-status">Completed</strong></div>
+      </aside>
+    </section>
+
+    <section class="lab-section" aria-labelledby="lab-title">
+      <div class="section-heading"><p>Interactive module 01</p><h2 id="lab-title">Robot Laboratory</h2></div>
+
+      <div class="lab-toolbar">
+        <fieldset class="track-selector">
+          <legend>Track configuration</legend>
+          <div class="track-options">
+            <button class="track-option active" type="button" data-track="basic" aria-pressed="true">Basic Circuit</button>
+            <button class="track-option" type="button" data-track="s-curve" aria-pressed="false">S-Curve</button>
+            <button class="track-option" type="button" data-track="advanced" aria-pressed="false">Advanced Circuit</button>
+          </div>
+        </fieldset>
+
+        <div class="simulation-controls">
+          <button id="start-simulation" class="control-button primary" type="button">Start Simulation</button>
+          <button id="pause-simulation" class="control-button" type="button" disabled>Pause</button>
+          <button id="reset-simulation" class="control-button" type="button">Reset</button>
+        </div>
+
+        <label class="speed-control" for="speed-slider"><span>Simulation speed</span><strong id="speed-value">1.0×</strong><input id="speed-slider" type="range" min="0.5" max="2" step="0.1" value="1"></label>
+      </div>
+
+      <div class="simulator-grid">
+        <div class="canvas-panel">
+          <canvas id="robot-canvas" width="800" height="520" aria-label="Interactive line-following robot simulation"></canvas>
+        </div>
+
+        <aside class="telemetry-panel" aria-label="Live robot telemetry">
+          <div class="telemetry-heading"><span>Live telemetry</span><i id="telemetry-status-dot"></i></div>
+          <dl>
+            <div><dt>Color sensor</dt><dd id="sensor-reading"><span class="sensor-dot"></span>White</dd></div>
+            <div><dt>Left motor</dt><dd id="left-motor">0%</dd></div>
+            <div><dt>Right motor</dt><dd id="right-motor">0%</dd></div>
+            <div><dt>Direction</dt><dd id="movement-direction">Stopped</dd></div>
+            <div><dt>Algorithm</dt><dd id="algorithm-status" class="status-muted">Ready</dd></div>
+            <div><dt>Elapsed time</dt><dd id="elapsed-time">0.0 s</dd></div>
+          </dl>
+          <div class="motor-bars" aria-label="Motor speed visualization">
+            <div><span>Left</span><div class="motor-track"><i id="left-motor-bar"></i></div></div>
+            <div><span>Right</span><div class="motor-track"><i id="right-motor-bar"></i></div></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="algorithm-section" aria-labelledby="algorithm-title">
+      <div class="section-heading"><p>How the algorithm works</p><h2 id="algorithm-title">Navigation Flow</h2></div>
+      <p class="simulation-note">This is an educational simulation of the project's algorithm, not an exact reproduction of the original EV3 source code.</p>
+      <div class="flowchart" aria-label="Simplified line-following algorithm">
+        <div class="flow-node active" data-step="start"><span>01</span><strong>Start</strong></div>
+        <div class="flow-arrow" aria-hidden="true">↓</div>
+        <div class="flow-node" data-step="read"><span>02</span><strong>Read Color Sensor</strong></div>
+        <div class="flow-arrow" aria-hidden="true">↓</div>
+        <div class="flow-node" data-step="check"><span>03</span><strong>Check Surface Color</strong></div>
+        <div class="flow-arrow" aria-hidden="true">↓</div>
+        <div class="flow-branches">
+          <div class="flow-node following" data-step="black"><span>BLACK</span><strong>Move Forward</strong></div>
+          <div class="flow-node searching" data-step="white"><span>WHITE</span><strong>Adjust Direction</strong><small>Search for the line</small></div>
+        </div>
+        <div class="flow-return" aria-hidden="true">Continue reading the sensor</div>
+      </div>
+    </section>
+
+    <section class="challenge-section" aria-labelledby="challenge-title">
+      <div class="section-heading"><p>Interactive module</p><h2 id="challenge-title">Robotics Challenge</h2></div>
+      <div class="robot-challenge-shell">
+        <div class="challenge-progress"><div><span>Question</span><strong id="robot-question-number">1 / 5</strong></div><div><span>Score</span><strong id="robot-challenge-score">0</strong></div></div>
+        <div class="challenge-question" id="robot-challenge-question">
+          <p class="challenge-category" id="robot-challenge-category">Color Sensors</p>
+          <h3 id="robot-challenge-prompt"></h3>
+          <div class="challenge-options" id="robot-challenge-options"></div>
+          <p class="challenge-feedback" id="robot-challenge-feedback" role="status" aria-live="polite"></p>
+        </div>
+        <div class="challenge-result" id="robot-challenge-result" hidden>
+          <p class="result-kicker">Challenge complete</p>
+          <h3 id="robot-result-title"></h3>
+          <p id="robot-result-message"></p>
+          <div class="robot-achievement" id="robot-achievement" hidden><span>◆</span><div><small>Achievement unlocked</small><strong>Robotics Engineer</strong></div></div>
+          <button class="replay-button" id="replay-robot-challenge" type="button">Replay challenge</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contribution-section" aria-labelledby="contribution-title">
+      <div class="section-heading"><p>Personal contribution</p><h2 id="contribution-title">My Role in Autonomous Navigation</h2></div>
+      <div class="contribution-grid">
+        <article class="contribution-main">
+          <p class="card-index">Ayhan Niyazli / 25%</p>
+          <h3>Developing the robot's program and line-following algorithm</h3>
+          <p>I was responsible for developing the robot's program and line-following algorithm.</p>
+          <p>My work included programming robot movement, processing color sensor information, controlling motor speeds, developing line-search behavior and testing and improving navigation.</p>
+          <blockquote>Translating an algorithm into physical movement required observing the robot, testing direction changes and refining how it responded when it found or lost the line.</blockquote>
+        </article>
+        <aside class="contribution-metric"><span>Individual contribution</span><strong>25%</strong><p>Team 43 / Mission 03</p></aside>
+      </div>
+    </section>
+
+    <section class="video-section" aria-labelledby="video-title">
+      <div class="section-heading"><p>Original record</p><h2 id="video-title">Project Video</h2></div>
+      <a class="video-card" href="https://www.youtube.com/watch?v=EpHvBqqY4OQ" target="_blank" rel="noopener noreferrer" aria-label="Watch the original Robotics project video on YouTube">
+        <span class="video-card-icon" aria-hidden="true">▶</span>
+        <span class="video-card-copy"><strong>Original Robotics Project Video</strong><span>Watch Team 43's line-following robot project and demonstration.</span></span>
+        <span class="video-card-action">WATCH ON YOUTUBE <b aria-hidden="true">↗</b></span>
       </a>
-    </div>
+    </section>
   </main>
+
   <footer class="site-footer" id="footer">
     <div class="footer-inner">
       <a class="footer-logo" href="#top">AYHAN<span>.</span></a>
@@ -45,6 +154,8 @@
       <p class="footer-location">ADA University <span></span> Baku, Azerbaijan</p>
     </div>
   </footer>
+
   <script src="js/main.js"></script>
+  <script src="js/robotics.js"></script>
 </body>
 </html>
