@@ -117,3 +117,45 @@
     draw();
   }
 })();
+
+
+// Project photo galleries: arrows, swipe, and full-size preview.
+(() => {
+  const dialog = document.querySelector('.gallery-lightbox');
+  const preview = dialog.querySelector('img');
+  const caption = dialog.querySelector('.gallery-lightbox-caption');
+  dialog.querySelector('.gallery-close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+  document.querySelectorAll('.project-gallery').forEach(gallery => {
+    const viewport = gallery.querySelector('.gallery-window');
+    const slides = Array.from(gallery.querySelectorAll('.gallery-slide'));
+    const previous = gallery.querySelector('.gallery-prev');
+    const next = gallery.querySelector('.gallery-next');
+    const count = gallery.querySelector('.gallery-count');
+    const index = () => Math.max(0, Math.min(slides.length - 1, Math.round(viewport.scrollLeft / (viewport.clientWidth || 1))));
+    const update = () => {
+      const current = index();
+      count.textContent = `${current + 1} / ${slides.length}`;
+      previous.disabled = current === 0;
+      next.disabled = current === slides.length - 1;
+    };
+    const move = direction => {
+      const target = Math.max(0, Math.min(slides.length - 1, index() + direction));
+      viewport.scrollTo({ left: target * viewport.clientWidth, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    };
+    previous.addEventListener('click', () => move(-1));
+    next.addEventListener('click', () => move(1));
+    viewport.addEventListener('scroll', update, { passive: true });
+    viewport.addEventListener('keydown', event => {
+      if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') { event.preventDefault(); move(event.key === 'ArrowLeft' ? -1 : 1); }
+    });
+    slides.forEach(slide => slide.querySelector('button').addEventListener('click', () => {
+      const image = slide.querySelector('img');
+      preview.src = image.src;
+      preview.alt = image.alt;
+      caption.textContent = slide.querySelector('figcaption').textContent;
+      dialog.showModal();
+    }));
+    update();
+  });
+})();

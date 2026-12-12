@@ -595,3 +595,24 @@ body.projects-page .nav-container {
     transform: none;
   }
 }
+
+
+/* Real project photo galleries */
+.project-gallery { margin: 0 0 18px; min-width: 0; }
+.project-gallery h3 { margin: 0 0 9px; color: var(--accent); font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; }
+.gallery-window { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 8px; }
+.gallery-window::-webkit-scrollbar { display: none; }
+.gallery-slide { flex: 0 0 100%; min-width: 0; margin: 0; scroll-snap-align: start; }
+.gallery-photo { display: block; width: 100%; padding: 0; border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); border-radius: 8px; overflow: hidden; background: #090f20; cursor: zoom-in; }
+.gallery-photo img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; }
+.gallery-slide figcaption { color: #bccae0; font-size: .72rem; padding: 8px 2px 4px; min-height: 2.5em; }
+.gallery-controls { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.gallery-controls button, .gallery-close { border: 1px solid color-mix(in srgb, var(--accent, #39d7ff) 45%, transparent); border-radius: 6px; background: #101a2c; color: var(--accent, #39d7ff); cursor: pointer; font: inherit; min-width: 44px; min-height: 44px; }
+.gallery-controls button:disabled { opacity: .35; cursor: default; }
+.gallery-count { color: #bccae0; font-size: .72rem; }
+.gallery-photo:focus-visible, .gallery-controls button:focus-visible, .gallery-close:focus-visible { outline: 2px solid var(--accent, #39d7ff); outline-offset: 2px; }
+.gallery-lightbox { position: fixed; width: min(92vw, 1000px); max-width: 92vw; max-height: 90dvh; padding: 48px 12px 12px; border: 1px solid #39d7ff; border-radius: 12px; background: #090f20; color: #fff; margin: auto; }
+.gallery-lightbox::backdrop { background: rgba(0,0,0,.85); }
+.gallery-lightbox img { display: block; width: 100%; max-height: 70dvh; object-fit: contain; }
+.gallery-close { position: absolute; top: 4px; right: 8px; font-size: 1.5rem; }
+.gallery-lightbox-caption { text-align: center; margin: 10px 0 0; font-size: .85rem; }
